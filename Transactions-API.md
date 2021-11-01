@@ -14,7 +14,7 @@
 
 ## Example queries:
 
-* `https://api.filecoin.energy/filchain?to=f0147496&block=500578`
+* `https://api.filecoin.energy/filchain?to=f0147496&block=500578&limit=1`
 
 ### response:
 ```
