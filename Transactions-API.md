@@ -3,13 +3,13 @@
 `https://api.filecoin.energy/filchain`
 
 ## Params:
-* `from`
-* `to`
-* `block`
-* `cid`
-* `method`
-* `limit       (default 500, max 500)`
-* `offset     (default 0)`
+* `from` -> all transactions from 'address'
+* `to` -> all transactions to 'address'
+* `block` -> all transactions included in 'block'
+* `cid` -> the transaction with 'cid'
+* `method` -> all transactions with 'method'
+* `limit       (default 500, max 500)` -> limit of returned items
+* `offset     (default 0)` -> start offset of the response list
 
 
 ## Example queries:
