@@ -16,7 +16,8 @@
 
 * `https://api.filecoin.energy/filchain?to=f0147496&block=500578`
 
-```[
+```
+[
     {
         "CID": "bafy2bzacec73gpgfzr3qvtohcef2ewvxmxezajmdl7oi3mnqbj7hnkjifu2d6",
         "Block": "500578",
@@ -34,7 +35,8 @@
         "GasUsed": "30009996",
         "Version": 0
     }
-]```
+]
+```
 
 * `https://api.filecoin.energy/filchain?from=f3rytwuijshrehrzrqhy7qa2ayjgxvdoikqvrd6gh4achpr5gxld2msdqn77h7lp4hupj6ssanovsbbnshilwq`
 * `https://api.filecoin.energy/filchain?to=f0147496&block=500578`
