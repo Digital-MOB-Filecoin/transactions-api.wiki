@@ -1,6 +1,6 @@
 # Transactions API
 
-The Transactions API is indexing all the Filecoin transaction from each block and can be used to get all the transaction: `from`, `to` with `cid`, `method` or included in `block` , the parameters can be combined as needed ex: `from=x&block=y&to=z&offset=a&method=b`
+The Transactions API is indexing all the Filecoin transactions from each block and can be used to get all the transaction: `from`, `to` with `cid`, `method` or included in `block` , the parameters can be combined as needed ex: `from=x&block=y&to=z&offset=a&method=b`
 
 `https://api.filecoin.energy/filchain`
 
