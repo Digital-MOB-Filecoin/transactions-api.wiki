@@ -1,6 +1,6 @@
 # Transactions API
 
-`https://api.filecoin.energy/filchain?to=f0147496&block=500578`
+`https://api.filecoin.energy/filchain`
 
 ## Params:
 * `from`
@@ -14,6 +14,7 @@
 
 ## Example queries:
 
+* `https://api.filecoin.energy/filchain?to=f0147496&block=500578`
 * `https://api.filecoin.energy/filchain?from=f3rytwuijshrehrzrqhy7qa2ayjgxvdoikqvrd6gh4achpr5gxld2msdqn77h7lp4hupj6ssanovsbbnshilwq`
 * `https://api.filecoin.energy/filchain?to=f0147496&block=500578`
 * `https://api.filecoin.energy/filchain?block=500574`
