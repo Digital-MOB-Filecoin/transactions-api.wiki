@@ -1,5 +1,8 @@
 # Transactions API
 
+The Transactions API providing access to all the transactions the Filecoin blockchain. The format of the response is: 
+
+`[{ "CID", "Block","From", "To", "Nonce", "Value", "GasLimit", "GasFeeCap", "GasPremium", "Method", "Params", "ExitCode", "Return", "GasUsed","Version"}, ..., ]`
 
 The Transactions API is indexing all the Filecoin transactions from each block and can be used to get all the transactions: `from`, `to` with `cid`, `method` or included in `block` , the parameters can be combined as needed, ex: `from=x&block=y&to=z&method=a`
 
