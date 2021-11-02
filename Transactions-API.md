@@ -4,7 +4,8 @@ The Transactions API providing access to all the transactions the Filecoin block
 
 `[{ "CID", "Block","From", "To", "Nonce", "Value", "GasLimit", "GasFeeCap", "GasPremium", "Method", "Params", "ExitCode", "Return", "GasUsed","Version"}, ..., ]`
 
-The Transactions API is indexing all the Filecoin transactions from each block and can be used to get all the transactions: `from`, `to` with `cid`, `method` or included in `block` , the parameters can be combined as needed, ex: `from=x&block=y&to=z&method=a`
+The Transactions API indexes all the Filecoin transactions from each block. It can be used to get all the transactions `from` or `to` a given address, filtered by `cid`, `method`, or `block`.
+
 
 ## API:
 `https://api.filecoin.energy/filchain`
