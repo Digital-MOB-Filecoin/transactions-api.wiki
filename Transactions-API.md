@@ -6,7 +6,7 @@ The Transactions API is indexing all the Filecoin transactions from each block a
 ## API:
 `https://api.filecoin.energy/filchain`
 
-The API is currently in beta version
+The API is currently in beta version.
 
 ## Params:
 * `from` -> all transactions from 'address'
