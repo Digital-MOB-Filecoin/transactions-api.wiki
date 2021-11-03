@@ -1,3 +1,3 @@
 ## Feedback
 
-Join #fil-green on Filecoin Slack.
+Join #transactions-api on Filecoin Slack.
